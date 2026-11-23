@@ -103,3 +103,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-11-20 | Strongest Median Streak | Hard | Binary Search | Python, TypeScript, C#, Java, Go | [challenges/2026-11-20-strongest-median-streak](challenges/2026-11-20-strongest-median-streak) |
 | 2026-11-21 | Food Truck Block Hopping | Medium | Dynamic Programming | Python, TypeScript, C#, Java, Go | [challenges/2026-11-21-food-truck-block-hopping](challenges/2026-11-21-food-truck-block-hopping) |
 | 2026-11-22 | Playlist Repeat Trim | Medium | Two Pointers / Sliding Window | Python, TypeScript, C#, Java, Go | [challenges/2026-11-22-playlist-repeat-trim](challenges/2026-11-22-playlist-repeat-trim) |
+| 2026-11-23 | Greenhouse Plot Rectangle | Hard | Stacks / Queues | Python, TypeScript, C#, Java, Go | [challenges/2026-11-23-greenhouse-plot-rectangle](challenges/2026-11-23-greenhouse-plot-rectangle) |
