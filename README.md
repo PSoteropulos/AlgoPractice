@@ -105,3 +105,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-11-22 | Playlist Repeat Trim | Medium | Two Pointers / Sliding Window | Python, TypeScript, C#, Java, Go | [challenges/2026-11-22-playlist-repeat-trim](challenges/2026-11-22-playlist-repeat-trim) |
 | 2026-11-23 | Greenhouse Plot Rectangle | Hard | Stacks / Queues | Python, TypeScript, C#, Java, Go | [challenges/2026-11-23-greenhouse-plot-rectangle](challenges/2026-11-23-greenhouse-plot-rectangle) |
 | 2026-11-24 | Rising Ticket Splits | Easy | Backtracking | Python, TypeScript, C#, Java, Go | [challenges/2026-11-24-rising-ticket-splits](challenges/2026-11-24-rising-ticket-splits) |
+| 2026-11-25 | Misprinted Serial Pairs | Medium | Hashing | Python, TypeScript, C#, Java, Go | [challenges/2026-11-25-misprinted-serial-pairs](challenges/2026-11-25-misprinted-serial-pairs) |
