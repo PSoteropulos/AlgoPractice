@@ -107,3 +107,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-11-24 | Rising Ticket Splits | Easy | Backtracking | Python, TypeScript, C#, Java, Go | [challenges/2026-11-24-rising-ticket-splits](challenges/2026-11-24-rising-ticket-splits) |
 | 2026-11-25 | Misprinted Serial Pairs | Medium | Hashing | Python, TypeScript, C#, Java, Go | [challenges/2026-11-25-misprinted-serial-pairs](challenges/2026-11-25-misprinted-serial-pairs) |
 | 2026-11-26 | Ridge Trail Free Pass | Medium | Trees | Python, TypeScript, C#, Java, Go | [challenges/2026-11-26-ridge-trail-free-pass](challenges/2026-11-26-ridge-trail-free-pass) |
+| 2026-11-27 | Unbroken Badge Ladders | Easy | Tries | Python, TypeScript, C#, Java, Go | [challenges/2026-11-27-unbroken-badge-ladders](challenges/2026-11-27-unbroken-badge-ladders) |
