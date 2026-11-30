@@ -110,3 +110,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-11-27 | Unbroken Badge Ladders | Easy | Tries | Python, TypeScript, C#, Java, Go | [challenges/2026-11-27-unbroken-badge-ladders](challenges/2026-11-27-unbroken-badge-ladders) |
 | 2026-11-28 | Shared Skill Squad | Medium | Bit Manipulation | Python, TypeScript, C#, Java, Go | [challenges/2026-11-28-shared-skill-squad](challenges/2026-11-28-shared-skill-squad) |
 | 2026-11-29 | Postage Kiosk Top-Up | Hard | Greedy | Python, TypeScript, C#, Java, Go | [challenges/2026-11-29-postage-kiosk-top-up](challenges/2026-11-29-postage-kiosk-top-up) |
+| 2026-11-30 | Odometer Reading Gap | Medium | Linked Lists | Python, TypeScript, C#, Java, Go | [challenges/2026-11-30-odometer-reading-gap](challenges/2026-11-30-odometer-reading-gap) |
