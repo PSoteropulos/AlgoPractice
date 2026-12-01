@@ -111,3 +111,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-11-28 | Shared Skill Squad | Medium | Bit Manipulation | Python, TypeScript, C#, Java, Go | [challenges/2026-11-28-shared-skill-squad](challenges/2026-11-28-shared-skill-squad) |
 | 2026-11-29 | Postage Kiosk Top-Up | Hard | Greedy | Python, TypeScript, C#, Java, Go | [challenges/2026-11-29-postage-kiosk-top-up](challenges/2026-11-29-postage-kiosk-top-up) |
 | 2026-11-30 | Odometer Reading Gap | Medium | Linked Lists | Python, TypeScript, C#, Java, Go | [challenges/2026-11-30-odometer-reading-gap](challenges/2026-11-30-odometer-reading-gap) |
+| 2026-12-01 | Beacon Relay Blackout | Easy | Graphs | Python, TypeScript, C#, Java, Go | [challenges/2026-12-01-beacon-relay-blackout](challenges/2026-12-01-beacon-relay-blackout) |
