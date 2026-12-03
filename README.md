@@ -113,3 +113,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-11-30 | Odometer Reading Gap | Medium | Linked Lists | Python, TypeScript, C#, Java, Go | [challenges/2026-11-30-odometer-reading-gap](challenges/2026-11-30-odometer-reading-gap) |
 | 2026-12-01 | Beacon Relay Blackout | Easy | Graphs | Python, TypeScript, C#, Java, Go | [challenges/2026-12-01-beacon-relay-blackout](challenges/2026-12-01-beacon-relay-blackout) |
 | 2026-12-02 | Cheapest Combo Meals | Medium | Heaps | Python, TypeScript, C#, Java, Go | [challenges/2026-12-02-cheapest-combo-meals](challenges/2026-12-02-cheapest-combo-meals) |
+| 2026-12-03 | Clock Tower Chimes | Hard | Math / Number Theory | Python, TypeScript, C#, Java, Go | [challenges/2026-12-03-clock-tower-chimes](challenges/2026-12-03-clock-tower-chimes) |
