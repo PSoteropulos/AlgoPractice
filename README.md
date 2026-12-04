@@ -114,3 +114,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-01 | Beacon Relay Blackout | Easy | Graphs | Python, TypeScript, C#, Java, Go | [challenges/2026-12-01-beacon-relay-blackout](challenges/2026-12-01-beacon-relay-blackout) |
 | 2026-12-02 | Cheapest Combo Meals | Medium | Heaps | Python, TypeScript, C#, Java, Go | [challenges/2026-12-02-cheapest-combo-meals](challenges/2026-12-02-cheapest-combo-meals) |
 | 2026-12-03 | Clock Tower Chimes | Hard | Math / Number Theory | Python, TypeScript, C#, Java, Go | [challenges/2026-12-03-clock-tower-chimes](challenges/2026-12-03-clock-tower-chimes) |
+| 2026-12-04 | Rival Trivia Teams | Medium | Union-Find | Python, TypeScript, C#, Java, Go | [challenges/2026-12-04-rival-trivia-teams](challenges/2026-12-04-rival-trivia-teams) |
