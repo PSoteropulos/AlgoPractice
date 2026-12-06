@@ -116,3 +116,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-03 | Clock Tower Chimes | Hard | Math / Number Theory | Python, TypeScript, C#, Java, Go | [challenges/2026-12-03-clock-tower-chimes](challenges/2026-12-03-clock-tower-chimes) |
 | 2026-12-04 | Rival Trivia Teams | Medium | Union-Find | Python, TypeScript, C#, Java, Go | [challenges/2026-12-04-rival-trivia-teams](challenges/2026-12-04-rival-trivia-teams) |
 | 2026-12-05 | Elevator Stop Log | Easy | Arrays / Strings | Python, TypeScript, C#, Java, Go | [challenges/2026-12-05-elevator-stop-log](challenges/2026-12-05-elevator-stop-log) |
+| 2026-12-06 | Rooftop Tank Pump Rate | Medium | Binary Search | Python, TypeScript, C#, Java, Go | [challenges/2026-12-06-rooftop-tank-pump-rate](challenges/2026-12-06-rooftop-tank-pump-rate) |
