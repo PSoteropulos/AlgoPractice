@@ -117,3 +117,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-04 | Rival Trivia Teams | Medium | Union-Find | Python, TypeScript, C#, Java, Go | [challenges/2026-12-04-rival-trivia-teams](challenges/2026-12-04-rival-trivia-teams) |
 | 2026-12-05 | Elevator Stop Log | Easy | Arrays / Strings | Python, TypeScript, C#, Java, Go | [challenges/2026-12-05-elevator-stop-log](challenges/2026-12-05-elevator-stop-log) |
 | 2026-12-06 | Rooftop Tank Pump Rate | Medium | Binary Search | Python, TypeScript, C#, Java, Go | [challenges/2026-12-06-rooftop-tank-pump-rate](challenges/2026-12-06-rooftop-tank-pump-rate) |
+| 2026-12-07 | Boardwalk Floodlight Budget | Hard | Dynamic Programming | Python, TypeScript, C#, Java, Go | [challenges/2026-12-07-boardwalk-floodlight-budget](challenges/2026-12-07-boardwalk-floodlight-budget) |
