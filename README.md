@@ -118,3 +118,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-05 | Elevator Stop Log | Easy | Arrays / Strings | Python, TypeScript, C#, Java, Go | [challenges/2026-12-05-elevator-stop-log](challenges/2026-12-05-elevator-stop-log) |
 | 2026-12-06 | Rooftop Tank Pump Rate | Medium | Binary Search | Python, TypeScript, C#, Java, Go | [challenges/2026-12-06-rooftop-tank-pump-rate](challenges/2026-12-06-rooftop-tank-pump-rate) |
 | 2026-12-07 | Boardwalk Floodlight Budget | Hard | Dynamic Programming | Python, TypeScript, C#, Java, Go | [challenges/2026-12-07-boardwalk-floodlight-budget](challenges/2026-12-07-boardwalk-floodlight-budget) |
+| 2026-12-08 | Farmers Market Shopping Stretch | Medium | Two Pointers / Sliding Window | Python, TypeScript, C#, Java, Go | [challenges/2026-12-08-farmers-market-shopping-stretch](challenges/2026-12-08-farmers-market-shopping-stretch) |
