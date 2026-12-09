@@ -119,3 +119,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-06 | Rooftop Tank Pump Rate | Medium | Binary Search | Python, TypeScript, C#, Java, Go | [challenges/2026-12-06-rooftop-tank-pump-rate](challenges/2026-12-06-rooftop-tank-pump-rate) |
 | 2026-12-07 | Boardwalk Floodlight Budget | Hard | Dynamic Programming | Python, TypeScript, C#, Java, Go | [challenges/2026-12-07-boardwalk-floodlight-budget](challenges/2026-12-07-boardwalk-floodlight-budget) |
 | 2026-12-08 | Farmers Market Shopping Stretch | Medium | Two Pointers / Sliding Window | Python, TypeScript, C#, Java, Go | [challenges/2026-12-08-farmers-market-shopping-stretch](challenges/2026-12-08-farmers-market-shopping-stretch) |
+| 2026-12-09 | Thermostat Swing Total | Medium | Stacks / Queues | Python, TypeScript, C#, Java, Go | [challenges/2026-12-09-thermostat-swing-total](challenges/2026-12-09-thermostat-swing-total) |
