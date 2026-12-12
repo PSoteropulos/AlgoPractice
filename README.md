@@ -122,3 +122,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-09 | Thermostat Swing Total | Medium | Stacks / Queues | Python, TypeScript, C#, Java, Go | [challenges/2026-12-09-thermostat-swing-total](challenges/2026-12-09-thermostat-swing-total) |
 | 2026-12-10 | Patio Paver Layouts | Hard | Backtracking | Python, TypeScript, C#, Java, Go | [challenges/2026-12-10-patio-paver-layouts](challenges/2026-12-10-patio-paver-layouts) |
 | 2026-12-11 | Signal Flag Codebook | Easy | Hashing | Python, TypeScript, C#, Java, Go | [challenges/2026-12-11-signal-flag-codebook](challenges/2026-12-11-signal-flag-codebook) |
+| 2026-12-12 | Ski Lift District Split | Medium | Trees | Python, TypeScript, C#, Java, Go | [challenges/2026-12-12-ski-lift-district-split](challenges/2026-12-12-ski-lift-district-split) |
