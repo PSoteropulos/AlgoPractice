@@ -123,3 +123,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-10 | Patio Paver Layouts | Hard | Backtracking | Python, TypeScript, C#, Java, Go | [challenges/2026-12-10-patio-paver-layouts](challenges/2026-12-10-patio-paver-layouts) |
 | 2026-12-11 | Signal Flag Codebook | Easy | Hashing | Python, TypeScript, C#, Java, Go | [challenges/2026-12-11-signal-flag-codebook](challenges/2026-12-11-signal-flag-codebook) |
 | 2026-12-12 | Ski Lift District Split | Medium | Trees | Python, TypeScript, C#, Java, Go | [challenges/2026-12-12-ski-lift-district-split](challenges/2026-12-12-ski-lift-district-split) |
+| 2026-12-13 | Garbled Telegram Decoder | Hard | Tries | Python, TypeScript, C#, Java, Go | [challenges/2026-12-13-garbled-telegram-decoder](challenges/2026-12-13-garbled-telegram-decoder) |
