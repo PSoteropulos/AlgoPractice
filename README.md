@@ -125,3 +125,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-12 | Ski Lift District Split | Medium | Trees | Python, TypeScript, C#, Java, Go | [challenges/2026-12-12-ski-lift-district-split](challenges/2026-12-12-ski-lift-district-split) |
 | 2026-12-13 | Garbled Telegram Decoder | Hard | Tries | Python, TypeScript, C#, Java, Go | [challenges/2026-12-13-garbled-telegram-decoder](challenges/2026-12-13-garbled-telegram-decoder) |
 | 2026-12-14 | Distinct Pastry Trays | Medium | Greedy | Python, TypeScript, C#, Java, Go | [challenges/2026-12-14-distinct-pastry-trays](challenges/2026-12-14-distinct-pastry-trays) |
+| 2026-12-15 | Ascending Photo Lineup | Easy | Linked Lists | Python, TypeScript, C#, Java, Go | [challenges/2026-12-15-ascending-photo-lineup](challenges/2026-12-15-ascending-photo-lineup) |
