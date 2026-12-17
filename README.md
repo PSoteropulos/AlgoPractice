@@ -127,3 +127,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-14 | Distinct Pastry Trays | Medium | Greedy | Python, TypeScript, C#, Java, Go | [challenges/2026-12-14-distinct-pastry-trays](challenges/2026-12-14-distinct-pastry-trays) |
 | 2026-12-15 | Ascending Photo Lineup | Easy | Linked Lists | Python, TypeScript, C#, Java, Go | [challenges/2026-12-15-ascending-photo-lineup](challenges/2026-12-15-ascending-photo-lineup) |
 | 2026-12-16 | Hallway Locker Interference | Medium | Bit Manipulation | Python, TypeScript, C#, Java, Go | [challenges/2026-12-16-hallway-locker-interference](challenges/2026-12-16-hallway-locker-interference) |
+| 2026-12-17 | Stage Build Critical Tasks | Medium | Graphs | Python, TypeScript, C#, Java, Go | [challenges/2026-12-17-stage-build-critical-tasks](challenges/2026-12-17-stage-build-critical-tasks) |
