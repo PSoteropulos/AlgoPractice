@@ -128,3 +128,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-15 | Ascending Photo Lineup | Easy | Linked Lists | Python, TypeScript, C#, Java, Go | [challenges/2026-12-15-ascending-photo-lineup](challenges/2026-12-15-ascending-photo-lineup) |
 | 2026-12-16 | Hallway Locker Interference | Medium | Bit Manipulation | Python, TypeScript, C#, Java, Go | [challenges/2026-12-16-hallway-locker-interference](challenges/2026-12-16-hallway-locker-interference) |
 | 2026-12-17 | Stage Build Critical Tasks | Medium | Graphs | Python, TypeScript, C#, Java, Go | [challenges/2026-12-17-stage-build-critical-tasks](challenges/2026-12-17-stage-build-critical-tasks) |
+| 2026-12-18 | Choir Riser Leveling | Hard | Heaps | Python, TypeScript, C#, Java, Go | [challenges/2026-12-18-choir-riser-leveling](challenges/2026-12-18-choir-riser-leveling) |
