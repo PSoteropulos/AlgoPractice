@@ -133,3 +133,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-20 | Snowbound Road Closures | Medium | Union-Find | Python, TypeScript, C#, Java, Go | [challenges/2026-12-20-snowbound-road-closures](challenges/2026-12-20-snowbound-road-closures) |
 | 2026-12-21 | Greenhouse Grow-Light Strips | Hard | Binary Search | Python, TypeScript, C#, Java, Go | [challenges/2026-12-21-greenhouse-grow-light-strips](challenges/2026-12-21-greenhouse-grow-light-strips) |
 | 2026-12-22 | Prime Gear Shuffle | Medium | Math / Number Theory | Python, TypeScript, C#, Java, Go | [challenges/2026-12-22-prime-gear-shuffle](challenges/2026-12-22-prime-gear-shuffle) |
+| 2026-12-23 | Gift Wrap Station | Easy | Dynamic Programming | Python, TypeScript, C#, Java, Go | [challenges/2026-12-23-gift-wrap-station](challenges/2026-12-23-gift-wrap-station) |
