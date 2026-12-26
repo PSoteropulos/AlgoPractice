@@ -136,3 +136,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-23 | Gift Wrap Station | Easy | Dynamic Programming | Python, TypeScript, C#, Java, Go | [challenges/2026-12-23-gift-wrap-station](challenges/2026-12-23-gift-wrap-station) |
 | 2026-12-24 | Lazy Susan Spin | Medium | Arrays / Strings | Python, TypeScript, C#, Java, Go | [challenges/2026-12-24-lazy-susan-spin](challenges/2026-12-24-lazy-susan-spin) |
 | 2026-12-25 | Nested Gift Boxes | Easy | Stacks / Queues | Python, TypeScript, C#, Java, Go | [challenges/2026-12-25-nested-gift-boxes](challenges/2026-12-25-nested-gift-boxes) |
+| 2026-12-26 | Toy Train Loop | Medium | Backtracking | Python, TypeScript, C#, Java, Go | [challenges/2026-12-26-toy-train-loop](challenges/2026-12-26-toy-train-loop) |
