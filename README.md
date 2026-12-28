@@ -138,3 +138,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-25 | Nested Gift Boxes | Easy | Stacks / Queues | Python, TypeScript, C#, Java, Go | [challenges/2026-12-25-nested-gift-boxes](challenges/2026-12-25-nested-gift-boxes) |
 | 2026-12-26 | Toy Train Loop | Medium | Backtracking | Python, TypeScript, C#, Java, Go | [challenges/2026-12-26-toy-train-loop](challenges/2026-12-26-toy-train-loop) |
 | 2026-12-27 | Full-Box Ornament Runs | Hard | Hashing | Python, TypeScript, C#, Java, Go | [challenges/2026-12-27-full-box-ornament-runs](challenges/2026-12-27-full-box-ornament-runs) |
+| 2026-12-28 | Snow Day Phone Tree | Easy | Trees | Python, TypeScript, C#, Java, Go | [challenges/2026-12-28-snow-day-phone-tree](challenges/2026-12-28-snow-day-phone-tree) |
