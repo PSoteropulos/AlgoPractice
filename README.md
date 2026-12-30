@@ -140,3 +140,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-27 | Full-Box Ornament Runs | Hard | Hashing | Python, TypeScript, C#, Java, Go | [challenges/2026-12-27-full-box-ornament-runs](challenges/2026-12-27-full-box-ornament-runs) |
 | 2026-12-28 | Snow Day Phone Tree | Easy | Trees | Python, TypeScript, C#, Java, Go | [challenges/2026-12-28-snow-day-phone-tree](challenges/2026-12-28-snow-day-phone-tree) |
 | 2026-12-29 | Countdown Letter Rail | Medium | Tries | Python, TypeScript, C#, Java, Go | [challenges/2026-12-29-countdown-letter-rail](challenges/2026-12-29-countdown-letter-rail) |
+| 2026-12-30 | Round Table Sparklers | Medium | Greedy | Python, TypeScript, C#, Java, Go | [challenges/2026-12-30-round-table-sparklers](challenges/2026-12-30-round-table-sparklers) |
