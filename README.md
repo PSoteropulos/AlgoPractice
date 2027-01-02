@@ -143,3 +143,4 @@ reference solution lives under `solutions/<date>-<slug>/reference.md`.
 | 2026-12-30 | Round Table Sparklers | Medium | Greedy | Python, TypeScript, C#, Java, Go | [challenges/2026-12-30-round-table-sparklers](challenges/2026-12-30-round-table-sparklers) |
 | 2026-12-31 | Countdown Reel Loop | Easy | Linked Lists | Python, TypeScript, C#, Java, Go | [challenges/2026-12-31-countdown-reel-loop](challenges/2026-12-31-countdown-reel-loop) |
 | 2027-01-01 | Midnight Firework Trio | Hard | Bit Manipulation | Python, TypeScript, C#, Java, Go | [challenges/2027-01-01-midnight-firework-trio](challenges/2027-01-01-midnight-firework-trio) |
+| 2027-01-02 | Frozen Pond Sled | Medium | Graphs | Python, TypeScript, C#, Java, Go | [challenges/2027-01-02-frozen-pond-sled](challenges/2027-01-02-frozen-pond-sled) |
